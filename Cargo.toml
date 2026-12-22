@@ -1,0 +1,57 @@
+[package]
+name = "kurulumcu"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Format sonrası programları tek arayüzden kuran ve güncelleyen Windows uygulaması"
+license = "MIT"
+readme = "README.md"
+keywords = ["windows", "winget", "installer", "updater"]
+categories = ["gui"]
+publish = false
+
+[dependencies]
+# Yalnızca DirectX 12: ekran kartı sürücüsü kurulmamış bilgisayarda WARP ile çalışır.
+# Vulkan ve OpenGL arka uçları kapalı, böylece vulkan-1.dll ve opengl32.dll hiç aranmaz.
+eframe = { version = "0.38.1", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "links", "wgpu_no_default_features"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+thiserror = "2"
+ureq = "3.6"
+wgpu = { version = "30", default-features = false, features = ["dx12"] }
+windows-sys = { version = "0.101", features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography",
+    "Win32_Security_Cryptography_Catalog",
+    "Win32_Security_Cryptography_Sip",
+    "Win32_Security_WinTrust",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[dev-dependencies]
+url = "2.5"
+
+[build-dependencies]
+winresource = "0.1"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+unwrap_used = "deny"
+undocumented_unsafe_blocks = "deny"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+opt-level = "s"
+
+[profile.dev]
+debug = "line-tables-only"

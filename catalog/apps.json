@@ -1,0 +1,1355 @@
+{
+  "categories": [
+    {
+      "id": "tarayici",
+      "name": "Tarayıcılar"
+    },
+    {
+      "id": "oyun",
+      "name": "Oyun"
+    },
+    {
+      "id": "gelistirici",
+      "name": "Geliştirici"
+    },
+    {
+      "id": "iletisim",
+      "name": "İletişim"
+    },
+    {
+      "id": "medya",
+      "name": "Müzik ve video"
+    },
+    {
+      "id": "ofis",
+      "name": "Ofis ve notlar"
+    },
+    {
+      "id": "tasarim",
+      "name": "Tasarım"
+    },
+    {
+      "id": "arac",
+      "name": "Sistem araçları"
+    },
+    {
+      "id": "guvenlik",
+      "name": "Güvenlik ve VPN"
+    },
+    {
+      "id": "bilesen",
+      "name": "Windows bileşenleri"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "Günlük",
+      "apps": [
+        "chrome",
+        "7zip",
+        "vlc",
+        "spotify",
+        "libreoffice",
+        "sumatra",
+        "everything",
+        "vcredist64",
+        "vcredist86"
+      ]
+    },
+    {
+      "name": "Oyuncu",
+      "apps": [
+        "steam",
+        "epic",
+        "discord",
+        "ea",
+        "ubisoft",
+        "7zip",
+        "afterburner",
+        "vcredist64",
+        "vcredist86",
+        "directx",
+        "dotnet10",
+        "dotnet8"
+      ]
+    },
+    {
+      "name": "Geliştirici",
+      "apps": [
+        "vscode",
+        "git",
+        "githubdesktop",
+        "nodejs",
+        "python",
+        "terminal",
+        "powershell",
+        "docker",
+        "notepadpp",
+        "7zip",
+        "powertoys"
+      ]
+    },
+    {
+      "name": "Öğrenci",
+      "apps": [
+        "firefox",
+        "libreoffice",
+        "sumatra",
+        "zoom",
+        "notion",
+        "googledrive",
+        "7zip",
+        "vlc"
+      ]
+    },
+    {
+      "name": "İçerik üretici",
+      "apps": [
+        "obs",
+        "gimp",
+        "krita",
+        "audacity",
+        "blender",
+        "kdenlive",
+        "handbrake",
+        "sharex",
+        "7zip"
+      ]
+    }
+  ],
+  "apps": [
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "category": "tarayici",
+      "description": "Gizliliğe önem veren açık kaynak tarayıcı",
+      "homepage": "https://www.mozilla.org/firefox/",
+      "winget": "Mozilla.Firefox",
+      "direct": {
+        "url": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=tr",
+        "kind": "exe",
+        "publisher": "Mozilla Corporation",
+        "silent_args": "/S /PreventRebootRequired=true"
+      }
+    },
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "category": "tarayici",
+      "description": "Google'ın tarayıcısı",
+      "homepage": "https://www.google.com/chrome/",
+      "winget": "Google.Chrome",
+      "winget_aliases": [
+        "Google.Chrome.EXE"
+      ],
+      "direct": {
+        "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
+        "kind": "msi",
+        "publisher": "Google LLC"
+      }
+    },
+    {
+      "id": "brave",
+      "name": "Brave",
+      "category": "tarayici",
+      "description": "Reklam engelleyicisi hazır gelen tarayıcı",
+      "homepage": "https://brave.com/download",
+      "winget": "Brave.Brave",
+      "direct": {
+        "url": "https://laptop-updates.brave.com/latest/winx64",
+        "kind": "exe",
+        "publisher": "Brave Software, Inc.",
+        "silent_args": "/silent /install"
+      }
+    },
+    {
+      "id": "opera",
+      "name": "Opera",
+      "category": "tarayici",
+      "description": "Kenar çubuklu tarayıcı",
+      "homepage": "https://www.opera.com/browsers/opera",
+      "winget": "Opera.Opera",
+      "direct": {
+        "url": "https://net.geo.opera.com/opera/stable/windows",
+        "kind": "exe",
+        "publisher": "Opera Norway AS",
+        "silent_args": "/silent /allusers=0"
+      }
+    },
+    {
+      "id": "operagx",
+      "name": "Opera GX",
+      "category": "tarayici",
+      "description": "Oyuncular için kaynak sınırlı Opera",
+      "homepage": "https://www.opera.com/gx",
+      "winget": "Opera.OperaGX",
+      "direct": {
+        "url": "https://net.geo.opera.com/opera_gx/stable/windows",
+        "kind": "exe",
+        "publisher": "Opera Norway AS",
+        "silent_args": "/silent /allusers=0"
+      }
+    },
+    {
+      "id": "vivaldi",
+      "name": "Vivaldi",
+      "category": "tarayici",
+      "description": "Her ayrıntısı özelleştirilebilen tarayıcı",
+      "homepage": "https://vivaldi.com/desktop/",
+      "winget": "Vivaldi.Vivaldi"
+    },
+    {
+      "id": "zen",
+      "name": "Zen Browser",
+      "category": "tarayici",
+      "description": "Dikey sekmeli, Firefox tabanlı tarayıcı",
+      "homepage": "https://zen-browser.app/",
+      "winget": "Zen-Team.Zen-Browser"
+    },
+    {
+      "id": "librewolf",
+      "name": "LibreWolf",
+      "category": "tarayici",
+      "description": "Gizlilik ayarları sıkılaştırılmış Firefox",
+      "homepage": "https://librewolf.net/",
+      "winget": "LibreWolf.LibreWolf"
+    },
+    {
+      "id": "floorp",
+      "name": "Floorp",
+      "category": "tarayici",
+      "description": "Firefox tabanlı, esnek düzenli tarayıcı",
+      "homepage": "https://floorp.app/en",
+      "winget": "Ablaze.Floorp"
+    },
+    {
+      "id": "tor",
+      "name": "Tor Browser",
+      "category": "tarayici",
+      "description": "Tor ağı üzerinden anonim gezinme",
+      "homepage": "https://www.torproject.org/",
+      "winget": "TorProject.TorBrowser"
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "category": "oyun",
+      "description": "Valve oyun mağazası",
+      "homepage": "https://store.steampowered.com/about/",
+      "winget": "Valve.Steam",
+      "direct": {
+        "url": "https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe",
+        "kind": "exe",
+        "publisher": "Valve Corp.",
+        "silent_args": "/S"
+      }
+    },
+    {
+      "id": "epic",
+      "name": "Epic Games Launcher",
+      "category": "oyun",
+      "description": "Epic oyun mağazası",
+      "homepage": "https://store.epicgames.com/",
+      "winget": "EpicGames.EpicGamesLauncher",
+      "direct": {
+        "url": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi",
+        "kind": "msi",
+        "publisher": "Epic Games Inc."
+      }
+    },
+    {
+      "id": "gog",
+      "name": "GOG Galaxy",
+      "category": "oyun",
+      "description": "DRM'siz oyun mağazası",
+      "homepage": "https://www.gog.com/galaxy",
+      "winget": "GOG.Galaxy",
+      "direct": {
+        "url": "https://webinstallers.gog-statics.com/download/GOG_Galaxy_2.0.exe",
+        "kind": "exe",
+        "publisher": "GOG  sp. z o.o",
+        "silent_args": null
+      }
+    },
+    {
+      "id": "ea",
+      "name": "EA app",
+      "category": "oyun",
+      "description": "EA oyunları",
+      "homepage": "https://www.ea.com/ea-app",
+      "winget": "ElectronicArts.EADesktop",
+      "direct": {
+        "url": "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller.exe",
+        "kind": "exe",
+        "publisher": "Electronic Arts, Inc.",
+        "silent_args": "/passive /norestart"
+      }
+    },
+    {
+      "id": "ubisoft",
+      "name": "Ubisoft Connect",
+      "category": "oyun",
+      "description": "Ubisoft oyunları",
+      "homepage": "https://ubisoftconnect.com/",
+      "winget": "Ubisoft.Connect",
+      "direct": {
+        "url": "https://static3.cdn.ubi.com/orbit/launcher_installer/UbisoftConnectInstaller.exe",
+        "kind": "exe",
+        "publisher": "UBISOFT ENTERTAINMENT INC.",
+        "silent_args": "/S"
+      }
+    },
+    {
+      "id": "battlenet",
+      "name": "Battle.net",
+      "category": "oyun",
+      "description": "Blizzard oyunları",
+      "homepage": "https://download.battle.net/",
+      "winget": "Blizzard.BattleNet",
+      "direct": {
+        "url": "https://downloader.battle.net/download/getInstaller?os=win&installer=Battle.net-Setup.exe",
+        "kind": "exe",
+        "publisher": "Blizzard Entertainment, Inc.",
+        "silent_args": null
+      }
+    },
+    {
+      "id": "minecraft",
+      "name": "Minecraft Launcher",
+      "category": "oyun",
+      "description": "Minecraft başlatıcısı",
+      "homepage": "https://www.minecraft.net/download",
+      "winget": "Mojang.MinecraftLauncher",
+      "direct": {
+        "url": "https://launcher.mojang.com/download/MinecraftInstaller.exe",
+        "kind": "exe",
+        "publisher": "Microsoft Corporation",
+        "silent_args": null
+      }
+    },
+    {
+      "id": "valorant",
+      "name": "VALORANT",
+      "category": "oyun",
+      "description": "Riot'un taktik nişancı oyunu, Avrupa sunucusu",
+      "homepage": "https://playvalorant.com/",
+      "winget": "RiotGames.Valorant.EU"
+    },
+    {
+      "id": "lol",
+      "name": "League of Legends",
+      "category": "oyun",
+      "description": "Türkiye sunucusu",
+      "homepage": "https://www.leagueoflegends.com/",
+      "winget": "RiotGames.LeagueOfLegends.TR"
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "category": "oyun",
+      "description": "Roblox oynatıcısı",
+      "homepage": "https://www.roblox.com/download",
+      "winget": "Roblox.Roblox"
+    },
+    {
+      "id": "geforcenow",
+      "name": "GeForce NOW",
+      "category": "oyun",
+      "description": "NVIDIA bulut oyun hizmeti",
+      "homepage": "https://www.nvidia.com/geforce-now",
+      "winget": "Nvidia.GeForceNow"
+    },
+    {
+      "id": "playnite",
+      "name": "Playnite",
+      "category": "oyun",
+      "description": "Bütün oyun kitaplıkları tek yerde",
+      "homepage": "https://playnite.link/",
+      "winget": "Playnite.Playnite"
+    },
+    {
+      "id": "heroic",
+      "name": "Heroic Games Launcher",
+      "category": "oyun",
+      "description": "Epic, GOG ve Amazon için açık kaynak başlatıcı",
+      "homepage": "https://heroicgameslauncher.com/",
+      "winget": "HeroicGamesLauncher.HeroicGamesLauncher"
+    },
+    {
+      "id": "prism",
+      "name": "Prism Launcher",
+      "category": "oyun",
+      "description": "Çok profilli Minecraft başlatıcısı",
+      "homepage": "https://prismlauncher.org/",
+      "winget": "PrismLauncher.PrismLauncher"
+    },
+    {
+      "id": "moonlight",
+      "name": "Moonlight",
+      "category": "oyun",
+      "description": "Oyunları başka cihaza aktarır",
+      "homepage": "https://moonlight-stream.org/",
+      "winget": "MoonlightGameStreamingProject.Moonlight"
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "category": "gelistirici",
+      "description": "Kod düzenleyici",
+      "homepage": "https://code.visualstudio.com/",
+      "winget": "Microsoft.VisualStudioCode",
+      "direct": {
+        "url": "https://update.code.visualstudio.com/latest/win32-x64-user/stable",
+        "kind": "exe",
+        "publisher": "Microsoft Corporation",
+        "silent_args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /MERGETASKS=!runcode"
+      }
+    },
+    {
+      "id": "visualstudio",
+      "name": "Visual Studio Community",
+      "category": "gelistirici",
+      "description": "C++ ve .NET geliştirme ortamı",
+      "homepage": "https://visualstudio.microsoft.com/",
+      "winget": "Microsoft.VisualStudio.Community"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "gelistirici",
+      "description": "Yapay zekâ destekli kod düzenleyici",
+      "homepage": "https://www.cursor.com/",
+      "winget": "Anysphere.Cursor"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "gelistirici",
+      "description": "Anthropic'in yapay zekâ yardımcısı",
+      "homepage": "https://claude.ai/download",
+      "winget": "Anthropic.Claude"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "category": "gelistirici",
+      "description": "Rust ile yazılmış hızlı kod düzenleyici",
+      "homepage": "https://zed.dev/",
+      "winget": "ZedIndustries.Zed"
+    },
+    {
+      "id": "sublime",
+      "name": "Sublime Text 4",
+      "category": "gelistirici",
+      "description": "Hafif metin düzenleyici",
+      "homepage": "https://www.sublimetext.com/",
+      "winget": "SublimeHQ.SublimeText.4"
+    },
+    {
+      "id": "notepadpp",
+      "name": "Notepad++",
+      "category": "gelistirici",
+      "description": "Not Defteri'nin gelişmişi",
+      "homepage": "https://notepad-plus-plus.org/",
+      "winget": "Notepad++.Notepad++"
+    },
+    {
+      "id": "toolbox",
+      "name": "JetBrains Toolbox",
+      "category": "gelistirici",
+      "description": "IntelliJ, PyCharm ve diğerlerini yönetir",
+      "homepage": "https://www.jetbrains.com/toolbox-app/",
+      "winget": "JetBrains.Toolbox"
+    },
+    {
+      "id": "androidstudio",
+      "name": "Android Studio",
+      "category": "gelistirici",
+      "description": "Android geliştirme ortamı",
+      "homepage": "https://developer.android.com/studio",
+      "winget": "Google.AndroidStudio"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "gelistirici",
+      "description": "Sürüm kontrol sistemi",
+      "homepage": "https://git-scm.com/",
+      "winget": "Git.Git"
+    },
+    {
+      "id": "githubdesktop",
+      "name": "GitHub Desktop",
+      "category": "gelistirici",
+      "description": "Git için görsel arayüz",
+      "homepage": "https://github.com/apps/desktop",
+      "winget": "GitHub.GitHubDesktop",
+      "direct": {
+        "url": "https://central.github.com/deployments/desktop/desktop/latest/win32",
+        "kind": "exe",
+        "publisher": "GitHub, Inc.",
+        "silent_args": "--silent"
+      }
+    },
+    {
+      "id": "ghcli",
+      "name": "GitHub CLI",
+      "category": "gelistirici",
+      "description": "GitHub'ı komut satırından kullanma",
+      "homepage": "https://cli.github.com/",
+      "winget": "GitHub.cli"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js LTS",
+      "category": "gelistirici",
+      "description": "JavaScript çalışma ortamı",
+      "homepage": "https://nodejs.org/",
+      "winget": "OpenJS.NodeJS.LTS"
+    },
+    {
+      "id": "python",
+      "name": "Python 3.14",
+      "category": "gelistirici",
+      "description": "Python dili",
+      "homepage": "https://www.python.org/",
+      "winget": "Python.Python.3.14"
+    },
+    {
+      "id": "rustup",
+      "name": "Rust (rustup)",
+      "category": "gelistirici",
+      "description": "Rust araç zinciri",
+      "homepage": "https://rustup.rs/",
+      "winget": "Rustlang.Rustup"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "category": "gelistirici",
+      "description": "Go dili",
+      "homepage": "https://go.dev/dl/",
+      "winget": "GoLang.Go"
+    },
+    {
+      "id": "jdk",
+      "name": "Java JDK 25 (Temurin)",
+      "category": "gelistirici",
+      "description": "Açık kaynak Java geliştirme paketi",
+      "homepage": "https://adoptium.net/",
+      "winget": "EclipseAdoptium.Temurin.25.JDK"
+    },
+    {
+      "id": "docker",
+      "name": "Docker Desktop",
+      "category": "gelistirici",
+      "description": "Konteyner ortamı",
+      "homepage": "https://www.docker.com/products/docker-desktop",
+      "winget": "Docker.DockerDesktop"
+    },
+    {
+      "id": "terminal",
+      "name": "Windows Terminal",
+      "category": "gelistirici",
+      "description": "Sekmeli komut satırı",
+      "homepage": "https://aka.ms/terminal",
+      "winget": "Microsoft.WindowsTerminal"
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell 7",
+      "category": "gelistirici",
+      "description": "Güncel PowerShell",
+      "homepage": "https://microsoft.com/PowerShell",
+      "winget": "Microsoft.PowerShell"
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "category": "gelistirici",
+      "description": "API deneme aracı",
+      "homepage": "https://www.postman.com/downloads/",
+      "winget": "Postman.Postman",
+      "direct": {
+        "url": "https://dl.pstmn.io/download/latest/win64",
+        "kind": "exe",
+        "publisher": "Postman, Inc.",
+        "silent_args": "--silent"
+      }
+    },
+    {
+      "id": "dbeaver",
+      "name": "DBeaver Community",
+      "category": "gelistirici",
+      "description": "Veritabanı yöneticisi",
+      "homepage": "https://dbeaver.io/download/",
+      "winget": "DBeaver.DBeaver.Community"
+    },
+    {
+      "id": "winscp",
+      "name": "WinSCP",
+      "category": "gelistirici",
+      "description": "SFTP ve FTP istemcisi",
+      "homepage": "https://winscp.net/",
+      "winget": "WinSCP.WinSCP"
+    },
+    {
+      "id": "putty",
+      "name": "PuTTY",
+      "category": "gelistirici",
+      "description": "SSH istemcisi",
+      "homepage": "https://www.chiark.greenend.org.uk/~sgtatham/putty/",
+      "winget": "PuTTY.PuTTY"
+    },
+    {
+      "id": "virtualbox",
+      "name": "VirtualBox",
+      "category": "gelistirici",
+      "description": "Sanal makine",
+      "homepage": "https://www.virtualbox.org/",
+      "winget": "Oracle.VirtualBox"
+    },
+    {
+      "id": "unityhub",
+      "name": "Unity Hub",
+      "category": "gelistirici",
+      "description": "Unity oyun motoru yöneticisi",
+      "homepage": "https://unity.com/unity-hub",
+      "winget": "Unity.UnityHub"
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "category": "gelistirici",
+      "description": "Açık kaynak oyun motoru",
+      "homepage": "https://godotengine.org/download/windows",
+      "winget": "GodotEngine.GodotEngine"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "category": "iletisim",
+      "description": "Sesli ve yazılı sohbet",
+      "homepage": "https://discord.com/download",
+      "winget": "Discord.Discord"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "category": "iletisim",
+      "description": "Mesajlaşma",
+      "homepage": "https://desktop.telegram.org/",
+      "winget": "Telegram.TelegramDesktop",
+      "direct": {
+        "url": "https://telegram.org/dl/desktop/win64",
+        "kind": "exe",
+        "publisher": "Telegram FZ-LLC",
+        "silent_args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-"
+      }
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "category": "iletisim",
+      "description": "Uçtan uca şifreli mesajlaşma",
+      "homepage": "https://www.signal.org/",
+      "winget": "OpenWhisperSystems.Signal"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "category": "iletisim",
+      "description": "Görüntülü toplantı",
+      "homepage": "https://zoom.us/",
+      "winget": "Zoom.Zoom",
+      "direct": {
+        "url": "https://zoom.us/client/latest/ZoomInstallerFull.msi?archType=x64",
+        "kind": "msi",
+        "publisher": "Zoom Communications, Inc."
+      }
+    },
+    {
+      "id": "teams",
+      "name": "Microsoft Teams",
+      "category": "iletisim",
+      "description": "Toplantı ve ekip sohbeti",
+      "homepage": "https://www.microsoft.com/microsoft-teams/",
+      "winget": "Microsoft.Teams"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "iletisim",
+      "description": "Ekip mesajlaşması",
+      "homepage": "https://slack.com/",
+      "winget": "SlackTechnologies.Slack"
+    },
+    {
+      "id": "thunderbird",
+      "name": "Thunderbird",
+      "category": "iletisim",
+      "description": "E-posta istemcisi",
+      "homepage": "https://www.thunderbird.net/",
+      "winget": "Mozilla.Thunderbird"
+    },
+    {
+      "id": "teamspeak",
+      "name": "TeamSpeak 3",
+      "category": "iletisim",
+      "description": "Oyuncular için sesli sohbet",
+      "homepage": "https://www.teamspeak.com/",
+      "winget": "TeamSpeakSystems.TeamSpeakClient"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC",
+      "category": "medya",
+      "description": "Her biçimi açan video oynatıcı",
+      "homepage": "https://www.videolan.org/vlc/",
+      "winget": "VideoLAN.VLC"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "category": "medya",
+      "description": "Müzik dinleme",
+      "homepage": "https://www.spotify.com/download/windows/",
+      "winget": "Spotify.Spotify",
+      "direct": {
+        "url": "https://download.scdn.co/SpotifySetup.exe",
+        "kind": "exe",
+        "publisher": "Spotify AB",
+        "silent_args": "/silent /skip-app-launch"
+      }
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "category": "medya",
+      "description": "Ekran kaydı ve canlı yayın",
+      "homepage": "https://obsproject.com/",
+      "winget": "OBSProject.OBSStudio"
+    },
+    {
+      "id": "potplayer",
+      "name": "PotPlayer",
+      "category": "medya",
+      "description": "Ayrıntılı video oynatıcı",
+      "homepage": "https://potplayer.tv/",
+      "winget": "Daum.PotPlayer"
+    },
+    {
+      "id": "klite",
+      "name": "K-Lite Codec Pack",
+      "category": "medya",
+      "description": "Ses ve video kodekleri",
+      "homepage": "https://codecguide.com/",
+      "winget": "CodecGuide.K-LiteCodecPack.Standard"
+    },
+    {
+      "id": "foobar",
+      "name": "foobar2000",
+      "category": "medya",
+      "description": "Hafif müzik çalar",
+      "homepage": "https://www.foobar2000.org/",
+      "winget": "PeterPawlowski.foobar2000"
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "category": "medya",
+      "description": "Ses kaydı ve düzenleme",
+      "homepage": "https://www.audacityteam.org/",
+      "winget": "Audacity.Audacity"
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "category": "medya",
+      "description": "Video dönüştürme",
+      "homepage": "https://handbrake.fr/",
+      "winget": "HandBrake.HandBrake"
+    },
+    {
+      "id": "stremio",
+      "name": "Stremio",
+      "category": "medya",
+      "description": "Medya merkezi",
+      "homepage": "https://www.stremio.com/",
+      "winget": "Stremio.Stremio"
+    },
+    {
+      "id": "plex",
+      "name": "Plex",
+      "category": "medya",
+      "description": "Kendi medya arşivini izleme",
+      "homepage": "https://www.plex.tv/",
+      "winget": "Plex.Plex"
+    },
+    {
+      "id": "itunes",
+      "name": "iTunes",
+      "category": "medya",
+      "description": "iPhone eşitleme ve müzik",
+      "homepage": "https://www.apple.com/itunes/",
+      "winget": "Apple.iTunes"
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "category": "ofis",
+      "description": "Ücretsiz ofis paketi",
+      "homepage": "https://www.libreoffice.org/",
+      "winget": "TheDocumentFoundation.LibreOffice"
+    },
+    {
+      "id": "onlyoffice",
+      "name": "ONLYOFFICE",
+      "category": "ofis",
+      "description": "Word ve Excel uyumlu ücretsiz ofis",
+      "homepage": "https://www.onlyoffice.com/",
+      "winget": "ONLYOFFICE.DesktopEditors"
+    },
+    {
+      "id": "office",
+      "name": "Microsoft 365",
+      "category": "ofis",
+      "description": "Word, Excel, PowerPoint. Lisans gerekir",
+      "homepage": "https://www.office.com/",
+      "winget": "Microsoft.Office"
+    },
+    {
+      "id": "acrobat",
+      "name": "Adobe Acrobat Reader",
+      "category": "ofis",
+      "description": "PDF okuyucu",
+      "homepage": "https://get.adobe.com/reader/",
+      "winget": "Adobe.Acrobat.Reader.64-bit"
+    },
+    {
+      "id": "sumatra",
+      "name": "SumatraPDF",
+      "category": "ofis",
+      "description": "Küçük ve hızlı PDF okuyucu",
+      "homepage": "https://www.sumatrapdfreader.org/",
+      "winget": "SumatraPDF.SumatraPDF"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "ofis",
+      "description": "Notlar ve proje takibi",
+      "homepage": "https://www.notion.com/desktop",
+      "winget": "Notion.Notion",
+      "direct": {
+        "url": "https://www.notion.com/desktop/windows/download",
+        "kind": "exe",
+        "publisher": "Notion Labs, Inc.",
+        "silent_args": "/S"
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "category": "ofis",
+      "description": "Markdown not defteri",
+      "homepage": "https://obsidian.md/",
+      "winget": "Obsidian.Obsidian"
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin",
+      "category": "ofis",
+      "description": "Açık kaynak not defteri",
+      "homepage": "https://joplinapp.org/",
+      "winget": "Joplin.Joplin"
+    },
+    {
+      "id": "googledrive",
+      "name": "Google Drive",
+      "category": "ofis",
+      "description": "Bulut depolama",
+      "homepage": "https://workspace.google.com/products/drive/",
+      "winget": "Google.GoogleDrive",
+      "direct": {
+        "url": "https://dl.google.com/drive-file-stream/GoogleDriveSetup.exe",
+        "kind": "exe",
+        "publisher": "Google LLC",
+        "silent_args": "--silent --skip_launch_new --gsuite_shortcuts=false"
+      }
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "category": "ofis",
+      "description": "Bulut depolama",
+      "homepage": "https://www.dropbox.com/",
+      "winget": "Dropbox.Dropbox"
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "category": "tasarim",
+      "description": "Fotoğraf düzenleme",
+      "homepage": "https://www.gimp.org/downloads/",
+      "winget": "GIMP.GIMP.3"
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "category": "tasarim",
+      "description": "Dijital çizim",
+      "homepage": "https://krita.org/",
+      "winget": "KDE.Krita"
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "category": "tasarim",
+      "description": "Vektör çizim",
+      "homepage": "https://inkscape.org/",
+      "winget": "Inkscape.Inkscape"
+    },
+    {
+      "id": "paintnet",
+      "name": "paint.net",
+      "category": "tasarim",
+      "description": "Basit resim düzenleme",
+      "homepage": "https://getpaint.net/",
+      "winget": "dotPDN.PaintDotNet"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "tasarim",
+      "description": "3B modelleme ve animasyon",
+      "homepage": "https://www.blender.org/",
+      "winget": "BlenderFoundation.Blender"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "tasarim",
+      "description": "Arayüz tasarımı",
+      "homepage": "https://www.figma.com/downloads/",
+      "winget": "Figma.Figma",
+      "direct": {
+        "url": "https://desktop.figma.com/win/FigmaSetup.exe",
+        "kind": "exe",
+        "publisher": "Figma, Inc.",
+        "silent_args": "--silent"
+      }
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "category": "tasarim",
+      "description": "Açık kaynak video düzenleme",
+      "homepage": "https://kdenlive.org/",
+      "winget": "KDE.Kdenlive"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "category": "tasarim",
+      "description": "Kolay video düzenleme",
+      "homepage": "https://www.capcut.com/",
+      "winget": "ByteDance.CapCut"
+    },
+    {
+      "id": "sharex",
+      "name": "ShareX",
+      "category": "tasarim",
+      "description": "Ekran görüntüsü ve kayıt",
+      "homepage": "https://getsharex.com/",
+      "winget": "ShareX.ShareX"
+    },
+    {
+      "id": "greenshot",
+      "name": "Greenshot",
+      "category": "tasarim",
+      "description": "Ekran görüntüsü",
+      "homepage": "https://getgreenshot.org/",
+      "winget": "Greenshot.Greenshot"
+    },
+    {
+      "id": "irfanview",
+      "name": "IrfanView",
+      "category": "tasarim",
+      "description": "Hızlı resim görüntüleyici",
+      "homepage": "https://www.irfanview.com/",
+      "winget": "IrfanSkiljan.IrfanView"
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip",
+      "category": "arac",
+      "description": "Ücretsiz arşiv programı",
+      "homepage": "https://7-zip.org/",
+      "winget": "7zip.7zip"
+    },
+    {
+      "id": "winrar",
+      "name": "WinRAR",
+      "category": "arac",
+      "description": "RAR arşiv programı",
+      "homepage": "https://www.win-rar.com/",
+      "winget": "RARLab.WinRAR"
+    },
+    {
+      "id": "everything",
+      "name": "Everything",
+      "category": "arac",
+      "description": "Dosyaları anında bulur",
+      "homepage": "https://www.voidtools.com/",
+      "winget": "voidtools.Everything"
+    },
+    {
+      "id": "powertoys",
+      "name": "PowerToys",
+      "category": "arac",
+      "description": "Microsoft'un Windows ek araçları",
+      "homepage": "https://github.com/microsoft/PowerToys",
+      "winget": "Microsoft.PowerToys"
+    },
+    {
+      "id": "qbittorrent",
+      "name": "qBittorrent",
+      "category": "arac",
+      "description": "Reklamsız torrent istemcisi",
+      "homepage": "https://www.qbittorrent.org/",
+      "winget": "qBittorrent.qBittorrent"
+    },
+    {
+      "id": "cpuz",
+      "name": "CPU-Z",
+      "category": "arac",
+      "description": "İşlemci ve bellek bilgisi",
+      "homepage": "https://www.cpuid.com/softwares/cpu-z.html",
+      "winget": "CPUID.CPU-Z"
+    },
+    {
+      "id": "hwmonitor",
+      "name": "HWMonitor",
+      "category": "arac",
+      "description": "Sıcaklık ve voltaj izleme",
+      "homepage": "https://www.cpuid.com/softwares/hwmonitor.html",
+      "winget": "CPUID.HWMonitor"
+    },
+    {
+      "id": "gpuz",
+      "name": "GPU-Z",
+      "category": "arac",
+      "description": "Ekran kartı bilgisi",
+      "homepage": "https://www.techpowerup.com/gpuz/",
+      "winget": "TechPowerUp.GPU-Z"
+    },
+    {
+      "id": "hwinfo",
+      "name": "HWiNFO",
+      "category": "arac",
+      "description": "Ayrıntılı donanım raporu",
+      "homepage": "https://www.hwinfo.com/",
+      "winget": "REALiX.HWiNFO"
+    },
+    {
+      "id": "diskinfo",
+      "name": "CrystalDiskInfo",
+      "category": "arac",
+      "description": "Disk sağlığı",
+      "homepage": "https://crystalmark.info/",
+      "winget": "CrystalDewWorld.CrystalDiskInfo"
+    },
+    {
+      "id": "diskmark",
+      "name": "CrystalDiskMark",
+      "category": "arac",
+      "description": "Disk hız testi",
+      "homepage": "https://crystalmark.info/",
+      "winget": "CrystalDewWorld.CrystalDiskMark"
+    },
+    {
+      "id": "afterburner",
+      "name": "MSI Afterburner",
+      "category": "arac",
+      "description": "Ekran kartı ayarı ve izleme",
+      "homepage": "https://www.msi.com/Landing/afterburner",
+      "winget": "Guru3D.Afterburner"
+    },
+    {
+      "id": "rufus",
+      "name": "Rufus",
+      "category": "arac",
+      "description": "Önyüklenebilir USB hazırlar",
+      "homepage": "https://rufus.ie/",
+      "winget": "Rufus.Rufus"
+    },
+    {
+      "id": "ventoy",
+      "name": "Ventoy",
+      "category": "arac",
+      "description": "Tek USB'de birden çok ISO",
+      "homepage": "https://www.ventoy.net/",
+      "winget": "Ventoy.Ventoy"
+    },
+    {
+      "id": "wiztree",
+      "name": "WizTree",
+      "category": "arac",
+      "description": "Diski neyin doldurduğunu gösterir",
+      "homepage": "https://diskanalyzer.com/",
+      "winget": "AntibodySoftware.WizTree"
+    },
+    {
+      "id": "treesize",
+      "name": "TreeSize Free",
+      "category": "arac",
+      "description": "Klasör boyutları",
+      "homepage": "https://www.jam-software.com/treesize_free",
+      "winget": "JAMSoftware.TreeSize.Free"
+    },
+    {
+      "id": "revo",
+      "name": "Revo Uninstaller",
+      "category": "arac",
+      "description": "Kalıntı bırakmadan kaldırma",
+      "homepage": "https://www.revouninstaller.com/",
+      "winget": "RevoUninstaller.RevoUninstaller"
+    },
+    {
+      "id": "anydesk",
+      "name": "AnyDesk",
+      "category": "arac",
+      "description": "Uzak masaüstü",
+      "homepage": "https://anydesk.com/",
+      "winget": "AnyDesk.AnyDesk"
+    },
+    {
+      "id": "teamviewer",
+      "name": "TeamViewer",
+      "category": "arac",
+      "description": "Uzak masaüstü",
+      "homepage": "https://www.teamviewer.com/",
+      "winget": "TeamViewer.TeamViewer",
+      "direct": {
+        "url": "https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe",
+        "kind": "exe",
+        "publisher": "TeamViewer Germany GmbH",
+        "silent_args": "/S"
+      }
+    },
+    {
+      "id": "ghub",
+      "name": "Logitech G HUB",
+      "category": "arac",
+      "description": "Logitech oyuncu donanımı ayarları",
+      "homepage": "https://www.logitechg.com/innovation/g-hub.html",
+      "winget": "Logitech.GHUB",
+      "direct": {
+        "url": "https://download01.logi.com/web/ftp/pub/techsupport/gaming/lghub_installer.exe",
+        "kind": "exe",
+        "publisher": "Logitech Inc",
+        "silent_args": "--silent"
+      }
+    },
+    {
+      "id": "optionsplus",
+      "name": "Logi Options+",
+      "category": "arac",
+      "description": "Logitech fare ve klavye ayarları",
+      "homepage": "https://www.logitech.com/software/logi-options-plus",
+      "winget": "Logitech.OptionsPlus"
+    },
+    {
+      "id": "rainmeter",
+      "name": "Rainmeter",
+      "category": "arac",
+      "description": "Masaüstü araçları",
+      "homepage": "https://www.rainmeter.net/",
+      "winget": "Rainmeter.Rainmeter"
+    },
+    {
+      "id": "eartrumpet",
+      "name": "EarTrumpet",
+      "category": "arac",
+      "description": "Uygulama başına ses ayarı",
+      "homepage": "https://eartrumpet.app",
+      "winget": "File-New-Project.EarTrumpet"
+    },
+    {
+      "id": "autohotkey",
+      "name": "AutoHotkey",
+      "category": "arac",
+      "description": "Klavye kısayolu ve otomasyon",
+      "homepage": "https://www.autohotkey.com/",
+      "winget": "AutoHotkey.AutoHotkey"
+    },
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden",
+      "category": "guvenlik",
+      "description": "Açık kaynak parola yöneticisi",
+      "homepage": "https://bitwarden.com/",
+      "winget": "Bitwarden.Bitwarden"
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "category": "guvenlik",
+      "description": "Çevrimdışı parola yöneticisi",
+      "homepage": "https://keepassxc.org/",
+      "winget": "KeePassXCTeam.KeePassXC"
+    },
+    {
+      "id": "onepassword",
+      "name": "1Password",
+      "category": "guvenlik",
+      "description": "Parola yöneticisi",
+      "homepage": "https://1password.com/downloads/windows",
+      "winget": "AgileBits.1Password"
+    },
+    {
+      "id": "protonpass",
+      "name": "Proton Pass",
+      "category": "guvenlik",
+      "description": "Proton parola yöneticisi",
+      "homepage": "https://proton.me/pass",
+      "winget": "Proton.ProtonPass"
+    },
+    {
+      "id": "malwarebytes",
+      "name": "Malwarebytes",
+      "category": "guvenlik",
+      "description": "Zararlı yazılım taraması",
+      "homepage": "https://www.malwarebytes.com/",
+      "winget": "Malwarebytes.Malwarebytes"
+    },
+    {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "category": "guvenlik",
+      "description": "Ücretsiz planı olan VPN",
+      "homepage": "https://protonvpn.com/",
+      "winget": "Proton.ProtonVPN"
+    },
+    {
+      "id": "nordvpn",
+      "name": "NordVPN",
+      "category": "guvenlik",
+      "description": "VPN",
+      "homepage": "https://nordvpn.com/",
+      "winget": "NordSecurity.NordVPN"
+    },
+    {
+      "id": "warp",
+      "name": "Cloudflare WARP",
+      "category": "guvenlik",
+      "description": "1.1.1.1 DNS ve WARP",
+      "homepage": "https://one.one.one.one/",
+      "winget": "Cloudflare.Warp",
+      "direct": {
+        "url": "https://1111-releases.cloudflareclient.com/win/latest",
+        "kind": "msi",
+        "publisher": "Cloudflare, Inc."
+      }
+    },
+    {
+      "id": "tailscale",
+      "name": "Tailscale",
+      "category": "guvenlik",
+      "description": "Cihazlar arası özel ağ",
+      "homepage": "https://tailscale.com/download",
+      "winget": "Tailscale.Tailscale"
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "category": "guvenlik",
+      "description": "VPN istemcisi",
+      "homepage": "https://www.wireguard.com/install/",
+      "winget": "WireGuard.WireGuard"
+    },
+    {
+      "id": "vcredist64",
+      "name": "Visual C++ Redistributable x64",
+      "category": "bilesen",
+      "description": "Birçok oyun ve program için gerekli",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "winget": "Microsoft.VCRedist.2015+.x64",
+      "direct": {
+        "url": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+        "kind": "exe",
+        "publisher": "Microsoft Corporation",
+        "silent_args": "/install /quiet /norestart"
+      }
+    },
+    {
+      "id": "vcredist86",
+      "name": "Visual C++ Redistributable x86",
+      "category": "bilesen",
+      "description": "32 bit programlar için gerekli",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "winget": "Microsoft.VCRedist.2015+.x86",
+      "direct": {
+        "url": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
+        "kind": "exe",
+        "publisher": "Microsoft Corporation",
+        "silent_args": "/install /quiet /norestart"
+      }
+    },
+    {
+      "id": "dotnet10",
+      "name": ".NET Desktop Runtime 10",
+      "category": "bilesen",
+      "description": "Güncel .NET programları için",
+      "homepage": "https://dotnet.microsoft.com/",
+      "winget": "Microsoft.DotNet.DesktopRuntime.10"
+    },
+    {
+      "id": "dotnet8",
+      "name": ".NET Desktop Runtime 8",
+      "category": "bilesen",
+      "description": ".NET 8 programları için",
+      "homepage": "https://dotnet.microsoft.com/",
+      "winget": "Microsoft.DotNet.DesktopRuntime.8"
+    },
+    {
+      "id": "directx",
+      "name": "DirectX End-User Runtime",
+      "category": "bilesen",
+      "description": "Eski oyunlar için gerekli",
+      "homepage": "https://www.microsoft.com/download/details.aspx?id=35",
+      "winget": "Microsoft.DirectX"
+    },
+    {
+      "id": "xna",
+      "name": "XNA Framework",
+      "category": "bilesen",
+      "description": "Terraria gibi XNA oyunları için",
+      "homepage": "https://www.microsoft.com/download/details.aspx?id=20914",
+      "winget": "Microsoft.XNARedist"
+    },
+    {
+      "id": "java",
+      "name": "Java 8",
+      "category": "bilesen",
+      "description": "Eski Java programları için",
+      "homepage": "https://www.java.com/",
+      "winget": "Oracle.JavaRuntimeEnvironment"
+    },
+    {
+      "id": "webview2",
+      "name": "WebView2 Runtime",
+      "category": "bilesen",
+      "description": "Web tabanlı programlar için",
+      "homepage": "https://developer.microsoft.com/microsoft-edge/webview2/",
+      "winget": "Microsoft.EdgeWebView2Runtime",
+      "direct": {
+        "url": "https://go.microsoft.com/fwlink/p/?LinkId=2124703",
+        "kind": "exe",
+        "publisher": "Microsoft Corporation",
+        "silent_args": "/silent /install"
+      }
+    }
+  ]
+}

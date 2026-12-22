@@ -1,0 +1,7 @@
+# crt-static: temiz kurulumda VCRUNTIME140.dll bulunmaz.
+# DEPENDENTLOADFLAG:0x800: DLL'ler yalnızca System32'den yüklenir (İndirilenler klasöründe DLL yerleştirme saldırısına karşı).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-arg=/DEPENDENTLOADFLAG:0x800"]
+
+[target.aarch64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-arg=/DEPENDENTLOADFLAG:0x800"]

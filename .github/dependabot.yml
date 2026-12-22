@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly
+    ignore:
+      # eframe ile aynı ana sürümde kalmalı; yoksa dx12 özelliği eframe'in wgpu'suna ulaşmaz
+      # ve pencere açılmaz. eframe yükseltilirken elle güncellenir.
+      - dependency-name: wgpu
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
