@@ -1,0 +1,36 @@
+name: Sürüm
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup update stable --no-self-update
+      - run: cargo test --locked
+      - run: cargo build --release --locked
+      - name: Özet dosyasını oluştur
+        shell: pwsh
+        run: |
+          Copy-Item target/release/kurulumcu.exe .
+          $hash = (Get-FileHash kurulumcu.exe -Algorithm SHA256).Hash.ToLower()
+          "$hash  kurulumcu.exe" | Out-File kurulumcu.exe.sha256 -Encoding ascii
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: kurulumcu.exe
+      - name: Sürümü yayınla
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create $env:TAG kurulumcu.exe kurulumcu.exe.sha256 --verify-tag --generate-notes
